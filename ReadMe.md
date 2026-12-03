@@ -97,6 +97,10 @@ overall height of the conveyor belt.
 -   Prepared the Arduino control arrangement for operation as part of
     the modular conveyor system.
 
+    [The Arduino code can be found here](./Code/ArduinoCode.ino)
+
+    ![](./Images/Image%20(17).JPG)
+
 #### 6. Soldering and system wiring
 
 -   Completed the required soldering work.
