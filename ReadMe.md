@@ -124,6 +124,22 @@ overall height of the conveyor belt.
   </tr>
 </table>
 
+#### 7. Why use LM7805 as 5V voltage regulator. 
+
+- The system was designed to use a single power source to supply both the motor and the microcontroller responsible for generating the pulse signals.
+
+- The microcontroller module can be easily replaced with any pulse-generation module or another microcontroller. Therefore, the required operating voltage for the module is either 5 V or 3.3 V, depending on the selected device.
+
+- According to the [LM7805 datasheet](https://cdn.sparkfun.com/assets/1/7/7/3/2/LM7805.pdf), the maximum allowable power dissipation (PD) is less than 15 W. During the experiment, the measured current consumption ranged from 70 mA to 170 mA. Since the voltage regulator drops the input voltage from 12 V to 5 V, the voltage difference is 7 V. Using the power dissipation formula (P = V \times I), the maximum power dissipation is:
+
+- [
+P = 7 \times 0.17 = 1.19,W
+]
+
+![](./Images/Image%20(18).JPG)
+
+- Therefore, the maximum estimated power dissipation is approximately 1.19 W, which is well below the specified maximum allowable power dissipation of 15 W.
+
 ### Completed outcome
 
 -   Completed the assembly and wiring of **four conveyor control
