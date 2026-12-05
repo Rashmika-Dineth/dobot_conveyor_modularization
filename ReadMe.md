@@ -89,6 +89,23 @@ overall height of the conveyor belt.
   </tr>
 </table>
 
+The settings are set as following, 
+
+ - Pulsus per revolution is 200. So, S1-ON, S2-ON S3-OFF
+
+ - The surrent of the motor is set to 1A and Peak is set to 1.2A. So, S4-ON, S5-OFF, S6-ON 
+
+<table>
+  <tr>
+    <td>
+      <img src="./Images/Image (23).jpg" alt="DOBOT M1 SCARA – Day 1" width="500">
+    </td>
+    <td>
+      <img src="./Images/Image (21).jpg" alt="DOBOT M1 SCARA – Day 1" width="500">
+    </td>
+  </tr>
+</table>
+
 #### 5. Arduino installation and program update
 
 -   Mounted the Arduino board as part of the conveyor control unit.
@@ -170,6 +187,9 @@ P = 7 \times 0.17 = 1.19,W
   </tr>
 </table>
 
+### How to connect with dobot
+
+![](./Images/Image%20(20).jpg)
 
 ### Summary
 
